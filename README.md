@@ -1,7 +1,7 @@
 # 👋 Olá, me chamo Thainá!
 
 🎓 Estudante de Desenvolvimento de Sistemas
-
+Sou uma pessoa analitica e determinada que lida bem com prazos e com certeza será de grande ajuda pra sua equipe! 
 💻 Atualmente aprendendo:
 - Python
 - HTML
